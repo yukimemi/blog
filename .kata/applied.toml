@@ -1,9 +1,9 @@
 preset = "github.com/yukimemi/pj-presets:base"
-applied_at = "2026-12-19T03:19:54.848962387Z"
+applied_at = "2027-01-02T03:20:27.257139641Z"
 
 [[templates]]
 source = "github.com/yukimemi/pj-base"
-rev = "4fc461379b7539f24276364805781838b92258a2"
+rev = "83310b970fba103bbfaed8553a745c173e7c7937"
 version = "0.18.0"
 
 [files.".agents/skills/renri/SKILL.md"]
@@ -41,7 +41,7 @@ content_hash = "8e573305bc9b45b40e4c4c24c0da7728771a12d81c4c1631d6e35f25a189cf84
 once_applied = true
 
 [files."AGENTS.md"]
-content_hash = "eda1e0bb5e01c20d22b4391a0062d66f4404529bed3dbce53e0d639b539468d6"
+content_hash = "519c74d736de655eded30f86c317d3cd546f4de8b2b50e71fccbb34159831806"
 
 [files."GEMINI.md"]
 content_hash = "3670f70a2f0be4013926bab6e878b90a42ad64c17899080aef4d193b246fa390"
